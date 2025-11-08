@@ -1,0 +1,5 @@
+build
+*.pdx
+.*
+Source/*.dylib
+Source/*.elf
